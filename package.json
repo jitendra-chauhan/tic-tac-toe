@@ -4,8 +4,8 @@
   "description": "tic tac toe NodeJS, Socket.io, Redis",
   "main": "index.js",
   "scripts": {
-    "build": "rimraf dist && tsc",
-    "start": "cross-env NODE_ENV=development concurrently \"tsc --watch\" \"nodemon -q dist/index.js\"",
+    "build": "node init && rimraf dist && tsc",
+    "start": "node init && cross-env NODE_ENV=development concurrently \"tsc --watch\" \"nodemon -q dist/index.js\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -33,6 +33,7 @@
     "cross-env": "^7.0.3",
     "dotenv": "^16.0.0",
     "express": "^4.17.3",
+    "node-fetch": "^3.3.2",
     "redis": "^3.1.2",
     "rimraf": "^3.0.2",
     "socket.io": "^4.4.1",
